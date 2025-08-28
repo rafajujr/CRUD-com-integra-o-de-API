@@ -2,6 +2,9 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
 
+Esse projeto foi desenvolvido com AngularJS, TypeScript, HTML e CSS. Tem integração com a API https://brasilapi.com.br
+Se trata de um projeto simple com cadastro de um usuário realizando o CRUD, buscando os dados sobre o Estado(UF) e Municipio pela API.
+
 ## Development server
 
 To start a local development server, run:
