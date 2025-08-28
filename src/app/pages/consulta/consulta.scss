@@ -1,0 +1,32 @@
+table {
+  width: 100%;
+  padding: 20px;
+
+  td {
+    border-bottom: 1px solid #ccc;
+  }
+
+  th {
+    border-bottom: 1px solid black;
+  }
+
+  td,
+  th {
+    background-color: #f5f5dc;
+    text-align: center;
+    width: 25%;
+    padding: 5px 10px;
+  }
+
+  button {
+    background-color: white;
+    border: 1px solid #3716f3;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #3716f3;
+      color: white;
+    }
+  }
+
+}

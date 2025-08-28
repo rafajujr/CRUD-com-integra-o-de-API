@@ -1,0 +1,72 @@
+<div fxLayout="row" fxLayoutAlingn="center">
+  <div fxLayout="column" fxFlex="10000px">
+    <form action="" class="mt-20" #buscaForm="ngForm" (ngSubmit)="pesquisar()">
+      <mat-card appearance="outlined">
+        <mat-card-header>
+          <mat-card-title>Consulta de clientes</mat-card-title>
+        </mat-card-header>
+        <mat-card-content class="mt-20">
+          <div>
+            <div>
+              <mat-form-field class="mt-20 full-width">
+                <mat-label>Nome: *</mat-label>
+                <input type="text" placeholder="Digite seu nome" matInput name="nomeBusca" [(ngModel)]="nomeBusca" />
+              </mat-form-field>
+            </div>
+          </div>
+        </mat-card-content>
+        <mat-card-actions>
+          <button mat-flat-button color="primary" type="submit">
+            <mat-icon fontIcon="search"></mat-icon>
+            Pesquisar
+          </button>
+        </mat-card-actions>
+      </mat-card>
+    </form>
+  </div>
+</div>
+
+<div>
+  <div>
+    <mat-card appearance="outlined">
+      <mat-card-header class="mt-20">
+        <mat-card-title>Resultado</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <table>
+          <thead>
+            <tr>
+
+              <th>Nome</th>
+              <th>E-mail</th>
+              <th>Data de Nascimento</th>
+              <th>CPF</th>
+              <th>Estado</th>
+              <th>Municipio</th>
+              <th>ação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let cliente of clientes">
+              <td>{{cliente.nome}}</td>
+              <td>{{cliente.email}}</td>
+              <td>{{cliente.dataNascimento}}</td>
+              <td>{{cliente.estado}}</td>
+              <td>{{cliente.municipio}}</td>
+              <td>{{cliente.cpf}}</td>
+              <td>
+                <p-button mat-button color="primary" (click)="editar(cliente.id!)">
+                  <mat-icon fontIcon="edit"></mat-icon>
+                  Editar
+                </p-button>
+            </td>
+            </tr>
+          </tbody>
+
+        </table>
+
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>
+
